@@ -1,16 +1,18 @@
 
-# 😈 DemoniTalk (v2.0.2 - DemonicAI Edition)   ![Android](https://img.shields.io/badge/Android-181717?style=flat&logo=android&logoColor=green) ![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=flat&logo=kotlin&logoColor=C81AEE) <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /> 
+# 😈 DemoniTalk (v2.0.2 - DemonicAI Edition)   ![Android](https://img.shields.io/badge/Android-181717?style=flat&logo=android&logoColor=green) ![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=flat&logo=kotlin&logoColor=C81AEE) <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="25" alt="Kotlin" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="25" alt="Android" /> 
 
 ## 😈 DemoniTalk — AI, Root & Accessibility Voice Automation Engine
     
 
 <a href="https://github.com/Jaypsmall/DemoniTalk/releases/download/demoni/DemoniTalk_v2.0.2_AI.apk">
-  <img src="https://img.shields.io/badge/DOWNLOAD_DEMONITALK_v2.0.2_AI_APK-181717?style=flat&logo=android&logoColor=green" alt="Download AI Release">    
+  <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_v2.0.2_AI_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+  </a>    
 <a href="https://github.com/Jaypsmall/DemoniTalk/releases/download/demoni/DemoniTalk_v2.0.1_AI.apk">
-  <img src="https://img.shields.io/badge/DOWNLOAD_DEMONITALK_v2.0.1_AI_APK-181717?style=flat&logo=android&logoColor=green" alt="Download AI Release">
+  <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_v2.0.1_AI_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+  </a>
 <a href="https://github.com/Jaypsmall/DemoniTalk/releases/download/root/DemoniTalk_v1.0.3.apk">
-  <img src="https://img.shields.io/badge/DOWNLOAD_DEMONITALK_v1.0.3_APK-181717?style=flat&logo=android&logoColor=green" alt="Download Root Release">
-</a>
+  <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_v1.0.3_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+  </a>
 
 ---
 
