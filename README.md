@@ -7,8 +7,8 @@
 <a href="https://github.com/Jaypsmall/DemoniTalk/releases/download/demoni/DemoniTalk_v2.0.2_AI.apk">
   <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_v2.0.2_AI_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
   </a>    
-<a href="https://github.com/Jaypsmall/DemoniTalk/releases/download/demoni/DemoniTalk_v2.0.1_AI.apk">
-  <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_v2.0.1_AI_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+<a href="https://github.com/Jaypsmall/DemoniTalk/releases/download/demoni/DemoniTalk_v2.0.5_AI.apk">
+  <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_v2.0.5_AI_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
   </a>
 <a href="https://github.com/Jaypsmall/DemoniTalk/releases/download/root/DemoniTalk_v1.0.3.apk">
   <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_v1.0.3_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
@@ -66,6 +66,15 @@
 > | **Accesibilidad** | `AccessibilityService API` para inspección de UI y automatización sin root |
 > | **Superusuario (Root)** | Integración con `Magisk` / `KernelSU` para inyección de comandos en shell `su` |
 > | **Overlay & Windowing** | Permiso `SYSTEM_ALERT_WINDOW` para la gestión de la interfaz flotante interactiva |
+
+---
+
+## 🔗 Familia Demoni Apps
+
+* **😈 DemoniTalk:** [https://jaypsmall.github.io/DemoniTalk/](https://jaypsmall.github.io/DemoniTalk/) — Edición estándar.
+* **👑 DemoniTalk Pro:** [https://jaypsmall.github.io/DemoniTalk-Pro/](https://jaypsmall.github.io/DemoniTalk-Pro/) — Edición profesional con doble reconocimiento de voz, accesibilidad y modo IA.
+* **🎨 DemoniDraw:** [https://jaypsmall.github.io/DemoniDraw/](https://jaypsmall.github.io/DemoniDraw/) — Automatización por gestos y figuras preconfiguradas (aplicación actual).
+* **📡 DemoniWifi:** [https://jaypsmall.github.io/DemoniWifi/](https://jaypsmall.github.io/DemoniWifi/) — Utilidades WiFi.
 
 ---
 
